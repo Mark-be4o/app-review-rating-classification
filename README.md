@@ -81,6 +81,10 @@ jupyter notebook
 - Repeat runs over several seeds, and investigate why LSTM/GRU collapsed (learning rate, sequence length, recurrent dropout).
 - Package the Gradio demo as a standalone `app.py`.
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
 ## Author
 
 Mark Ayman · [GitHub](https://github.com/Mark-be4o)
